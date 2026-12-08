@@ -26,7 +26,7 @@ import { runBot, LAMPORTS_PER_SOL } from './vendor/makefun-bot.ts';
 import type { Batch, BotState, OrderInput } from './vendor/makefun-bot.ts';
 
 const SOL = 1_000_000_000n;
-const BUY_SIZE_LAMPORTS = 20_000_000n; // 0.02 SOL per entry
+const BUY_SIZE_LAMPORTS = 10_000_000n; // 0.01 SOL per entry (the round-trip minimum)
 const MIN_ROUND_TRIP_LAMPORTS = 10_000_000n; // 0.01 SOL guardrail
 const MAX_OPEN_POSITIONS = 5;
 const MAX_SLIPPAGE_BPS = 500;
